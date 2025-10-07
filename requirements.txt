@@ -1,0 +1,19 @@
+# ===== DEPENDÊNCIAS ESSENCIAIS (APENAS O NECESSÁRIO) =====
+
+# Automação Web - CORE
+playwright==1.45.0
+playwright-stealth==1.0.6
+
+# Bot Telegram
+python-telegram-bot==21.5
+
+# Análise de Dados
+pandas==2.2.2
+numpy==1.26.4
+
+# Armazenamento
+aiosqlite==0.20.0
+
+# Utilidades
+python-dotenv==1.0.1
+colorama==0.4.6

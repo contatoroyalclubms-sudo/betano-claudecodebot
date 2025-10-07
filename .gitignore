@@ -1,0 +1,43 @@
+# ===== BETANO ANALYZER - GITIGNORE =====
+
+# ⚠️ ARQUIVOS SENSÍVEIS - NUNCA FAZER COMMIT
+.env
+.env.*
+*.env
+session_data.json
+credentials.json
+secrets/
+*.key
+
+# Dados do navegador (contém sessões OAuth)
+browser_data/
+browser_backup/
+
+# Logs do sistema
+logs/
+*.log
+
+# Screenshots e dados sensíveis
+screenshots/
+*.png
+*.jpg
+
+# Dados sensíveis
+data/
+reports/
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
